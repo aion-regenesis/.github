@@ -21,5 +21,3 @@ Aion ReGenesis is an independent technology and research company. We build intel
 - **Responsible innovation** — careful handling of data and its consequences
 
 Contact: aion.regenesis.info@gmail.com
-
-Channels (Telegram): https://t.me/+PtBRwlQI8q8zOTgy
